@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roman — Now</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #0f0f0f;
+      --surface: #181818;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --muted: #888;
+      --accent: #7c8cf8;
+      --font: 'Georgia', serif;
+      --mono: 'Courier New', monospace;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 1.05rem;
+      line-height: 1.75;
+      min-height: 100vh;
+      padding: 3rem 1.5rem;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 3.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: normal;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+
+    .updated {
+      display: inline-block;
+      margin-top: 1.2rem;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      font-size: 0.7rem;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: var(--text);
+      margin-bottom: 0.75rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      padding: 0.85rem 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      margin-bottom: 0.6rem;
+      font-size: 0.97rem;
+    }
+
+    ul li + li {
+      margin-top: 0.5rem;
+    }
+
+    .item-label {
+      display: block;
+      font-weight: bold;
+      color: var(--text);
+      margin-bottom: 0.1rem;
+    }
+
+    .item-note {
+      display: block;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Roman</h1>
+      <p class="tagline">A snapshot of what I'm up to right now.</p>
+      <span class="updated">Updated: March 2026</span>
+    </header>
+
+    <section>
+      <h2>Intro</h2>
+      <p>
+        Hey, I'm Roman. This is my <a href="https://nownownow.com/about" target="_blank" rel="noopener">now page</a> —
+        a living document of what I'm focused on at this point in my life.
+      </p>
+    </section>
+
+    <section>
+      <h2>Working On</h2>
+      <ul>
+        <li>
+          <span class="item-label">This Now Page</span>
+          <span class="item-note">Building a personal corner of the web to stay intentional.</span>
+        </li>
+        <li>
+          <span class="item-label">Your project here</span>
+          <span class="item-note">Add what you're currently building or exploring.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Reading</h2>
+      <ul>
+        <li>
+          <span class="item-label">Your book title here</span>
+          <span class="item-note">Author — Add a short note about what you think of it.</span>
+        </li>
+        <li>
+          <span class="item-label">Your book title here</span>
+          <span class="item-note">Author — Add a short note about what you think of it.</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Inspired by the <a href="https://nownownow.com" target="_blank" rel="noopener">/now movement</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>
